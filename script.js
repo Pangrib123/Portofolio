@@ -1,0 +1,1 @@
+alert(Selamat datang Dihalaman portofolio saya!);
